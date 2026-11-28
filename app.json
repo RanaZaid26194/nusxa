@@ -1,0 +1,78 @@
+{
+  "expo": {
+    "name": "Nusxa",
+    "slug": "nusxa",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "nusxa",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nusxa.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Nusxa needs camera access to scan your prescriptions.",
+        "NSPhotoLibraryUsageDescription": "Nusxa needs photo library access to upload prescription images.",
+        "UIRequiredDeviceCapabilities": ["arm64"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0EA5E9"
+      },
+      "package": "com.nusxa.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.VIBRATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "googlePlayServices": {
+        "autoDeleteReportException": true
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Nusxa to access your camera to scan prescriptions."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#2563EB"
+        }
+      ],
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Nusxa to use Face ID to unlock the app."
+        }
+      ],
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-transparent.png",
+          "backgroundColor": "#000000",
+          "imageWidth": 200
+        }
+      ],
+      "./plugins/with-today-shortcut",
+      "./plugins/with-next-dose-widget"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
