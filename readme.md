@@ -8,13 +8,13 @@ Handwritten doctor prescriptions are notoriously difficult to read, leading to d
 
 ## 3. Tools & Technologies Used
 - **Frontend / Mobile**: React Native (Expo SDK 54), TypeScript, Expo Router
-- **Database & Storage**: SQLite (WAL mode) with `expo-sqlite`, `expo-secure-store`
+- **Database & Storage**: SQLite (WAL mode) with expo-sqlite, expo-secure-store
 - **AI & Computer Vision**: Google Gemini 2.5 Flash (Multimodal Vision OCR), Groq (Llama 3.3 70B), OpenRouter fallback
 - **Localization**: Native Noto Nastaliq Urdu typography, Expo Speech (bilingual TTS)
-- **Native Android Extension**: Custom Kotlin AppWidget (`NextDoseWidgetProvider.kt`)
+- **Native Android Extension**: Custom Kotlin AppWidget (NextDoseWidgetProvider.kt)
 - **Backend / Edge**: Cloudflare Workers (serverless AI proxy)
 
 ## 4. Test Login & Demo Details
-- **App Lock Default PIN**: `1234` (or tap biometric bypass in simulator)
+- **App Lock Default PIN**: 1234 (or tap biometric bypass in simulator)
 - **Demo Mode**: The app runs offline-first with pre-seeded drug monographs and demo schedules. No mandatory cloud sign-up required.
-- **AI Scanner Testing**: Sample prescriptions are available in `eval/golden/` for camera scan simulation.
+- **AI Scanner Testing**: Sample prescriptions are available in eval/golden/ for camera scan simulation.
