@@ -297,3 +297,8 @@ No secret values are stored in any of these files.
 
 ## Release Distribution
 Production binaries (v1.0.0 universal and optimised APKs) are packaged and available under GitHub Releases.
+
+
+## Demo Testing & Verification
+- Offline SQLite database comes pre-seeded with Pakistani brand-to-generic monographs.
+- Full test credentials and app lock bypass PIN (1234) documented in README.
