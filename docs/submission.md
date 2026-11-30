@@ -293,3 +293,7 @@ No secret values are stored in any of these files.
 - **Verified on a physical Android device (2026-09-02):** the OCR failure paths, observed through `adb logcat`. A bare `Aborted` now classifies as `code: 'timeout'`, `Network request failed` as `code: 'offline'`, and a deployed-proxy 504 arrived as a human-readable summary with `statusCode: 504` after 46 s — inside the app's 60 s budget, so the client never aborted. Payload sizes measured at 0.14 MB per page and 0.57 MB for three pages. No raw provider JSON reached the UI.
 - **Not verified in this environment:** Android/iOS artifact builds (no SDK build run; no artifacts in repo) and `npm run eval` (the golden set is empty — see §11).
 - **Known documentation inconsistency:** `readme.md`'s quick start suggests Expo Go, which cannot host the app's native modules; a development build is required (noted in §5/§11).
+
+
+## Release Distribution
+Production binaries (v1.0.0 universal and optimised APKs) are packaged and available under GitHub Releases.
